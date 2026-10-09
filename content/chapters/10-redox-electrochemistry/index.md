@@ -70,15 +70,15 @@ estimated_core_time: "6个核心单元"
 
 ## 核心单元
 
-| 单元 | 标题 | 状态 |
-|---|---|---|
-| 10.1 | [氧化数、半反应与配平](./10-01-oxidation-state-half-reaction-balancing.md) | 初稿完成 |
-| 10.2 | [原电池、电极与标准电势](./10-02-galvanic-cell-electrode-potential.md) | 初稿完成 |
-| 10.3 | [电势、自由能与平衡常数](./10-03-potential-gibbs-equilibrium.md) | 初稿完成 |
-| 10.4 | [Nernst方程与实际条件](./10-04-nernst-nonstandard.md) | 初稿完成 |
-| 10.5 | [电解、化学电源与腐蚀](./10-05-electrolysis-batteries-corrosion.md) | 初稿完成 |
-| 10.6 | [Latimer图、Frost图与歧化](./10-06-latimer-frost-disproportionation.md) | 初稿完成 |
-| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) | 已完成并章内复核 |
+| 单元 | 标题 |
+|---|---|
+| 10.1 | [氧化数、半反应与配平](./10-01-oxidation-state-half-reaction-balancing.md) |
+| 10.2 | [原电池、电极与标准电势](./10-02-galvanic-cell-electrode-potential.md) |
+| 10.3 | [电势、自由能与平衡常数](./10-03-potential-gibbs-equilibrium.md) |
+| 10.4 | [Nernst方程与实际条件](./10-04-nernst-nonstandard.md) |
+| 10.5 | [电解、化学电源与腐蚀](./10-05-electrolysis-batteries-corrosion.md) |
+| 10.6 | [Latimer图、Frost图与歧化](./10-06-latimer-frost-disproportionation.md) |
+| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) |
 
 ## 本章不负责
 
@@ -90,4 +90,8 @@ estimated_core_time: "6个核心单元"
 - 配位形成常数的系统建立（留给第11章）。
 
 本章首先建立电子计量和热力学电势；实验电池的功率、寿命与速率问题明确标注边界。
-10.1至10.6及章末复习已完成符号、公式、数值、守恒、练习和跨节连贯性复核。
+
+!!! note "本章状态"
+
+    首轮自学稿，已按两轮独立评审修订；尚未完成正式科学审校与目标读者试学。
+    页内估时未按修订新增内容重新校准，仅供参考。说明见[课程说明](../../course-guide.md)。

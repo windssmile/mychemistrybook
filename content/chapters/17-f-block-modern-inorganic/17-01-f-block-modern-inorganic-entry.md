@@ -437,8 +437,9 @@ Ce(IV)/Ce(III)可用于氧化还原与储氧材料的讨论，须区分水溶液
 Nd₂Fe₁₄B磁体把成分、晶体各向异性和磁畴控制联系起来；Eu、Tb配合物的发光把配体吸光、
 能量转移和f能级联系起来，不能把所有配合物都归为同一颜色或效率。
 独居石与氟碳铈矿是代表性稀土矿物，混合镧系离子半径接近，使分离依赖细小平衡差别。
-这些应用分别回接[氧化还原](../10-redox-electrochemistry/index.md)、
-[固体](../05-intermolecular-solids/index.md)和[配位电子结构](../11-coordination-chemistry/index.md)。
+这些应用分别回接[10.4 配位与电势](../10-redox-electrochemistry/10-04-nernst-nonstandard.md)、
+[5.6 缺陷与能带](../05-intermolecular-solids/05-06-solid-types-defects-bands.md)和
+[11.6 颜色与磁性](../11-coordination-chemistry/11-06-spin-stability-color-magnetism.md)。
 
 ---
 

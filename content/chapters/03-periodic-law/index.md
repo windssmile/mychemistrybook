@@ -59,13 +59,13 @@ estimated_core_time: "4个核心单元"
 
 ## 核心单元
 
-| 单元 | 标题 | 状态 |
-|---|---|---|
-| 3.1 | [屏蔽、穿透与有效核电荷](./03-01-shielding-penetration-effective-nuclear-charge.md) | 初稿完成 |
-| 3.2 | [原子半径与离子半径](./03-02-atomic-ionic-radii.md) | 初稿完成 |
-| 3.3 | [电离能、电子亲和能与电负性](./03-03-ionization-affinity-electronegativity.md) | 初稿完成 |
-| 3.4 | [周期性预测：金属性与氧化态](./03-04-periodic-prediction-metallicity-oxidation-states.md) | 初稿完成 |
-| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) | 初稿完成 |
+| 单元 | 标题 |
+|---|---|
+| 3.1 | [屏蔽、穿透与有效核电荷](./03-01-shielding-penetration-effective-nuclear-charge.md) |
+| 3.2 | [原子半径与离子半径](./03-02-atomic-ionic-radii.md) |
+| 3.3 | [电离能、电子亲和能与电负性](./03-03-ionization-affinity-electronegativity.md) |
+| 3.4 | [周期性预测：金属性与氧化态](./03-04-periodic-prediction-metallicity-oxidation-states.md) |
+| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) |
 
 ## 本章不负责
 
@@ -76,6 +76,7 @@ estimated_core_time: "4个核心单元"
 - 完整相对论周期效应；
 - 把经验趋势包装成无例外定律。
 
-章末知识地图、综合练习和测验已完成。3.1～3.4已通过首轮章内整体复核，并已回看
-第2章关于穿透、排布和轨道能量的表述。第4章完成后又复核了电负性差、离子性—
-共价性连续谱、氧化态与实际电荷、第二周期多键能力及主族超价边界，相关表述一致。
+!!! note "本章状态"
+
+    首轮自学稿，已按两轮独立评审修订；尚未完成正式科学审校与目标读者试学。
+    页内估时未按修订新增内容重新校准，仅供参考。说明见[课程说明](../../course-guide.md)。

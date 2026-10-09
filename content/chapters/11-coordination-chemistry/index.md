@@ -71,15 +71,15 @@ estimated_core_time: "6个核心单元"
 
 ## 核心单元
 
-| 单元 | 标题 | 状态 |
-|---|---|---|
-| 11.1 | [配位实体、配体与命名](./11-01-entities-ligands-nomenclature.md) | 初稿完成 |
-| 11.2 | [配位几何与异构](./11-02-geometry-isomerism.md) | 初稿完成 |
-| 11.3 | [配位平衡、形成常数与螯合](./11-03-formation-constants-chelation.md) | 初稿完成 |
-| 11.4 | [软硬酸碱与选择性](./11-04-hsab-selectivity.md) | 初稿完成 |
-| 11.5 | [晶体场分裂与配位几何](./11-05-crystal-field-geometry.md) | 初稿完成 |
-| 11.6 | [自旋、稳定性、颜色与磁性](./11-06-spin-stability-color-magnetism.md) | 初稿完成 |
-| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) | 已复核 |
+| 单元 | 标题 |
+|---|---|
+| 11.1 | [配位实体、配体与命名](./11-01-entities-ligands-nomenclature.md) |
+| 11.2 | [配位几何与异构](./11-02-geometry-isomerism.md) |
+| 11.3 | [配位平衡、形成常数与螯合](./11-03-formation-constants-chelation.md) |
+| 11.4 | [软硬酸碱与选择性](./11-04-hsab-selectivity.md) |
+| 11.5 | [晶体场分裂与配位几何](./11-05-crystal-field-geometry.md) |
+| 11.6 | [自旋、稳定性、颜色与磁性](./11-06-spin-stability-color-magnetism.md) |
+| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) |
 
 ## 本章不负责
 
@@ -91,3 +91,8 @@ estimated_core_time: "6个核心单元"
 - 多金属簇和配位聚合物的完整命名。
 
 本章采用足以支持大一无机化学的单核配位框架，复杂命名与电子结构会明确标注边界。
+
+!!! note "本章状态"
+
+    首轮自学稿，已按两轮独立评审修订；尚未完成正式科学审校与目标读者试学。
+    页内估时未按修订新增内容重新校准，仅供参考。说明见[课程说明](../../course-guide.md)。

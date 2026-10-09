@@ -51,15 +51,15 @@ estimated_core_time: "6个核心单元"
 
 ## 核心单元
 
-| 单元 | 标题 | 状态 |
-|---|---|---|
-| 8.1 | [酸碱模型、结构与溶剂](./08-01-models-structure-solvent.md) | 初稿完成 |
-| 8.2 | [水的自偶电离与强酸强碱](./08-02-water-strong-acid-base.md) | 初稿完成 |
-| 8.3 | [弱酸弱碱与近似](./08-03-weak-acid-base-approximations.md) | 初稿完成 |
-| 8.4 | [多元酸、盐水解与物种分布](./08-04-polyprotic-salt-hydrolysis-speciation.md) | 初稿完成 |
-| 8.5 | [缓冲溶液](./08-05-buffer-solutions.md) | 初稿完成 |
-| 8.6 | [酸碱滴定与综合判断](./08-06-acid-base-titration.md) | 初稿完成 |
-| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) | 已完成并章内复核 |
+| 单元 | 标题 |
+|---|---|
+| 8.1 | [酸碱模型、结构与溶剂](./08-01-models-structure-solvent.md) |
+| 8.2 | [水的自偶电离与强酸强碱](./08-02-water-strong-acid-base.md) |
+| 8.3 | [弱酸弱碱与近似](./08-03-weak-acid-base-approximations.md) |
+| 8.4 | [多元酸、盐水解与物种分布](./08-04-polyprotic-salt-hydrolysis-speciation.md) |
+| 8.5 | [缓冲溶液](./08-05-buffer-solutions.md) |
+| 8.6 | [酸碱滴定与综合判断](./08-06-acid-base-titration.md) |
+| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) |
 
 ## 本章不负责
 
@@ -70,5 +70,7 @@ estimated_core_time: "6个核心单元"
 - 高离子强度溶液的完整活度校正；
 - 非水溶剂和超强酸的系统理论。
 
-8.1至8.6核心单元与章末复习已完成；第9章完成后又回看了pH、物种分布、缓冲容量和
-酸碱—沉淀耦合接口。第11章完成后仍需复核配体质子化接口。
+!!! note "本章状态"
+
+    首轮自学稿，已按两轮独立评审修订；尚未完成正式科学审校与目标读者试学。
+    页内估时未按修订新增内容重新校准，仅供参考。说明见[课程说明](../../course-guide.md)。

@@ -70,13 +70,13 @@ HCl、HBr、HI那样完全解离？卤素怎样出现\(+1,+3,+5,+7\)等正氧化
 
 ## 核心单元
 
-| 单元 | 标题 | 状态 |
-|---|---|---|
-| 15.1 | [卤素单质与氧化性](./15-01-halogen-elements-oxidizing-power.md) | 初稿完成 |
-| 15.2 | [卤化氢、氢卤酸与卤化物](./15-02-hydrogen-halides-hydrohalic-acids-halides.md) | 初稿完成 |
-| 15.3 | [卤素含氧酸、互卤化物与多卤离子](./15-03-oxoacids-interhalogens-polyhalides.md) | 初稿完成 |
-| 15.4 | [稀有气体化学与“超价”模型](./15-04-noble-gas-chemistry-hypervalent-models.md) | 初稿完成 |
-| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) | 章内复核完成 |
+| 单元 | 标题 |
+|---|---|
+| 15.1 | [卤素单质与氧化性](./15-01-halogen-elements-oxidizing-power.md) |
+| 15.2 | [卤化氢、氢卤酸与卤化物](./15-02-hydrogen-halides-hydrohalic-acids-halides.md) |
+| 15.3 | [卤素含氧酸、互卤化物与多卤离子](./15-03-oxoacids-interhalogens-polyhalides.md) |
+| 15.4 | [稀有气体化学与“超价”模型](./15-04-noble-gas-chemistry-hypervalent-models.md) |
+| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) |
 
 ## 本章不负责
 
@@ -88,3 +88,8 @@ HCl、HBr、HI那样完全解离？卤素怎样出现\(+1,+3,+5,+7\)等正氧化
 - 提供卤素、无水HF、强氧化性氟化物或Xe化合物的制备操作。
 
 本章坚持“先列能量账本，再谈趋势；先定具体物种，再谈氧化性”的顺序。
+
+!!! note "本章状态"
+
+    首轮自学稿，已按两轮独立评审修订；尚未完成正式科学审校与目标读者试学。
+    页内估时未按修订新增内容重新校准，仅供参考。说明见[课程说明](../../course-guide.md)。

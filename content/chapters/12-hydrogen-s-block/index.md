@@ -65,13 +65,13 @@ s区价电子
 
 ## 核心单元
 
-| 单元 | 标题 | 状态 |
-|---|---|---|
-| 12.1 | [氢、同位素与氢化物](./12-01-hydrogen-isotopes-hydrides.md) | 初稿完成 |
-| 12.2 | [s区周期趋势、单质与制备](./12-02-s-block-trends-elements-preparation.md) | 初稿完成 |
-| 12.3 | [氧化物、过氧化物、超氧化物与氢氧化物](./12-03-oxides-peroxides-superoxides-hydroxides.md) | 初稿完成 |
-| 12.4 | [盐类、溶解性与Li、Be的特殊性](./12-04-salts-solubility-li-be.md) | 初稿完成 |
-| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) | 已复核 |
+| 单元 | 标题 |
+|---|---|
+| 12.1 | [氢、同位素与氢化物](./12-01-hydrogen-isotopes-hydrides.md) |
+| 12.2 | [s区周期趋势、单质与制备](./12-02-s-block-trends-elements-preparation.md) |
+| 12.3 | [氧化物、过氧化物、超氧化物与氢氧化物](./12-03-oxides-peroxides-superoxides-hydroxides.md) |
+| 12.4 | [盐类、溶解性与Li、Be的特殊性](./12-04-salts-solubility-li-be.md) |
+| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) |
 
 ## 本章不负责
 
@@ -83,3 +83,8 @@ s区价电子
 
 本章采用“电子结构—能量竞争—代表性反应—迁移预测”的元素化学主线，不按物质清单
 逐项记忆。
+
+!!! note "本章状态"
+
+    首轮自学稿，已按两轮独立评审修订；尚未完成正式科学审校与目标读者试学。
+    页内估时未按修订新增内容重新校准，仅供参考。说明见[课程说明](../../course-guide.md)。

@@ -508,7 +508,7 @@ w_{\mathrm{non\text{-}PV,min,on}}
 若\(p_{\ce{CO2}}=0.80\)、\(p_{\ce{CO}}=0.20\ \mathrm{bar}\)，
 \(\Delta_\mathrm rG=-20.0+RT\ln64\approx+14.6\ \mathrm{kJ\,mol^{-1}}\)。
 氧从铁氧化物转移到CO把两个半过程实际连接起来；真实炉内还需考虑中间氧化物、碳沉积与动力学。
-热力学稳定与反应惰性的分工见[11.3](../11-coordination-chemistry/11-03-formation-constants-chelation.md)。
+热力学稳定与动力学持久的区别见下文第10节。
 
 ---
 

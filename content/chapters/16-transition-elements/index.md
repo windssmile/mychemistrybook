@@ -69,15 +69,15 @@ d电子 + 配位场
 
 ## 核心单元
 
-| 单元 | 标题 | 状态 |
-|---|---|---|
-| 16.1 | [d区总论：氧化态、配位、颜色与催化](./16-01-d-block-overview-oxidation-coordination-color-catalysis.md) | 初稿完成 |
-| 16.2 | [Ti与V：早期过渡金属](./16-02-titanium-vanadium.md) | 初稿完成 |
-| 16.3 | [Cr与Mn：含氧物种和强氧化剂](./16-03-chromium-manganese-oxo-oxidants.md) | 初稿完成 |
-| 16.4 | [Fe、Co与Ni：水溶液、配位和催化](./16-04-iron-cobalt-nickel.md) | 初稿完成 |
-| 16.5 | [Cu与Ag：配位、沉淀与歧化](./16-05-copper-silver.md) | 初稿完成 |
-| 16.6 | [Zn、Cd、Hg与d区反应网络](./16-06-zinc-cadmium-mercury-networks.md) | 初稿完成 |
-| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) | 章内复核完成 |
+| 单元 | 标题 |
+|---|---|
+| 16.1 | [d区总论：氧化态、配位、颜色与催化](./16-01-d-block-overview-oxidation-coordination-color-catalysis.md) |
+| 16.2 | [Ti与V：早期过渡金属](./16-02-titanium-vanadium.md) |
+| 16.3 | [Cr与Mn：含氧物种和强氧化剂](./16-03-chromium-manganese-oxo-oxidants.md) |
+| 16.4 | [Fe、Co与Ni：水溶液、配位和催化](./16-04-iron-cobalt-nickel.md) |
+| 16.5 | [Cu与Ag：配位、沉淀与歧化](./16-05-copper-silver.md) |
+| 16.6 | [Zn、Cd、Hg与d区反应网络](./16-06-zinc-cadmium-mercury-networks.md) |
+| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) |
 
 ## 本章不负责
 
@@ -89,3 +89,8 @@ d电子 + 配位场
 - 把元素名称直接等同于毒性等级或环境风险。
 
 本章只选择少数代表体系，把第9—11章的平衡、电势和配位理论用于真实元素网络。
+
+!!! note "本章状态"
+
+    首轮自学稿，已按两轮独立评审修订；尚未完成正式科学审校与目标读者试学。
+    页内估时未按修订新增内容重新校准，仅供参考。说明见[课程说明](../../course-guide.md)。
