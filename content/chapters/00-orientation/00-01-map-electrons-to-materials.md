@@ -216,7 +216,7 @@ level: core
 
 ### 3.3 能量与稳定性：哪些状态更有利
 
-“键断裂需要能量”和“形成新相互作用释放或分散能量”只是能量账本的一部分。
+“键断裂需要能量”和“形成相互作用通常伴随能量降低”只是能量账本的一部分。
 体系的变化还涉及热、功、能量分散和环境条件。第5、6章会逐步建立这些概念。
 
 稳定也必须附带条件：某状态在给定温度、压力和组成下较有利，不代表它在任何
@@ -578,6 +578,12 @@ level: core
 
 ### 练习3
 
+<details markdown="1"><summary>提示</summary>
+
+先问这句话是在报告测量，还是在概括、解释或预测。
+
+</details>
+
 <details markdown="1">
 <summary>完整答案</summary>
 
@@ -587,6 +593,12 @@ level: core
 </details>
 
 ### 练习4
+
+<details markdown="1"><summary>提示</summary>
+
+把模型要回答的问题与它刻意忽略的细节分开。
+
+</details>
 
 <details markdown="1">
 <summary>完整答案</summary>
@@ -599,6 +611,12 @@ level: core
 
 ### 练习5
 
+<details markdown="1"><summary>提示</summary>
+
+分别问“最终倾向什么状态”和“多快能到达”。
+
+</details>
+
 <details markdown="1">
 <summary>完整答案</summary>
 
@@ -609,6 +627,12 @@ level: core
 </details>
 
 ### 练习6
+
+<details markdown="1"><summary>提示</summary>
+
+先列一项可观察事实，再列至少两项仍需查证的条件。
+
+</details>
 
 <details markdown="1">
 <summary>思路</summary>

@@ -492,6 +492,30 @@ K=K_\mathrm{sp}\beta_2
 
 ---
 
+### 把溶解度与歧化算到底
+
+沿用本节题设\(K_\mathrm{sp}(\ce{AgCl})=1.8\times10^{-10}\)、\(\beta_2=1.7\times10^7\)，
+再给\(K_\mathrm{sp}(\ce{AgI})=8.3\times10^{-17}\)。25 ℃浓度近似，忽略质子化与单氨中间体，
+无初始卤离子、固体过量、二氨配合物占优时，\(s^2\approx K_\mathrm{sp}\beta_2[\ce{NH3}]^2\)。
+
+| 条件 | AgCl的s / mol L⁻¹ | AgI的s / mol L⁻¹ |
+|---|---:|---:|
+| 自由NH₃固定1.00 mol/L | 0.0553 | 0.0000376 |
+| 总氨1.00 mol/L，计入2s配位消耗 | 0.0498 | 0.0000376 |
+
+第二行由\(s=b(C_N-2s)\)、\(b=\sqrt{K_\mathrm{sp}\beta_2}\)求得
+\(s=bC_N/(1+2b)\)。AgCl消耗约0.100 mol/L氨，不能当作可忽略；自由Ag⁺比例
+\(1/(\beta_2[\ce{NH3}]^2)\ll1\)，主物种近似自洽。
+氨质子化加入后的同数据升级例见[18.3](../18-integration-learning-paths/18-03-coupled-aqueous-equilibria.md)。
+
+简单水合Cu(I)歧化\(\ce{2Cu+ -> Cu^2+ + Cu(s)}\)：
+由[10.2](../10-redox-electrochemistry/10-02-galvanic-cell-electrode-potential.md)得
+\(E^\circ=0.521-0.153=0.368\ \mathrm V\)，转移电子数**n=1**，
+\(\log_{10}K=6.220\)，\(K=1.66\times10^6\)。
+不能因式中有两个Cu⁺就把n写成2；配位或沉淀稳定Cu(I)时需另算条件平衡。
+
+---
+
 ## 19. 贯通例题三：Cu(I)歧化与配体
 
 某配体选择性稳定Cu(I)，对Cu(II)和Cu(0)影响很小。歧化趋势如何改变？

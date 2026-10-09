@@ -402,6 +402,16 @@ Q_\mathrm{sp}^c
 
 ---
 
+### 沉淀pH不是固有常数
+
+题设25 ℃、自由M²⁺初始0.0100 mol/L、\(K_\mathrm{sp}[\ce{M(OH)2}]=10^{-16}\)，
+忽略水解、配位和活度修正。开始沉淀时\([\ce{OH-}]=\sqrt{10^{-16}/0.0100}=10^{-7}\)，
+pH=7.00。若初始浓度降至\(10^{-4}\ \mathrm{mol/L}\)，起始pH改为8.00。
+**提示与检查：** 写Qsp并用混合后的自由金属浓度；未到饱和用分析量，沉淀后必须扣除固相消耗。
+硫化物的有限总量实例见[14.6](../14-nitrogen-oxygen-groups/14-06-sulfur-sulfides-oxides-oxoacids.md)。
+
+---
+
 ## 10. 常见误区
 
 1. 用混合前浓度直接计算\(Q_\mathrm{sp}\)；
@@ -504,7 +514,7 @@ Q_\mathrm{sp}^c
 
 本页离子积沿用第7章反应商定义，溶度积依据IUPAC术语；访问日期为2026-07-24：
 
-- [IUPAC Gold Book：reaction quotient](https://goldbook.iupac.org/terms/view/R05156)
+- [7.5 反应商、自由能与平衡移动](../07-kinetics-equilibrium/07-05-reaction-quotient-gibbs-shift.md)：本书反应商定义与标准态约定。
 - [IUPAC Gold Book：solubility product](https://goldbook.iupac.org/terms/view/S05742)
 - [IUPAC Gold Book：activity](https://goldbook.iupac.org/terms/view/A00115)
 

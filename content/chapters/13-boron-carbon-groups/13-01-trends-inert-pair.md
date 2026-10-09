@@ -324,6 +324,18 @@ d、f电子对核电荷的屏蔽并不完全，使外层电子感受到的有效
 
 ---
 
+### Al/Ga与Sn的两类数据证据
+
+气相第一电离能Al约5.986 eV、Ga约5.999 eV，向下一周期没有简单降低；
+来源：[NIST原子电离能](https://www.nist.gov/pml/ground-levels-and-ionization-energies-neutral-atoms)。
+Cordero共价半径Al约121 pm、Ga约122 pm（同体系，带经验不确定度），
+支持尺寸变化被填充d电子后不完全屏蔽部分抵消，不能用“向下必显著变大”替代数据。
+[共价半径来源](https://doi.org/10.1039/B801115J)。
+Sn(IV)/Sn(II)在酸性水合参考的电势与反应实例见[13.5](./13-05-silicon-silicates-tin-lead.md)；
+Pb(IV)通常需写具体氧化物半反应，不能把不同物种和酸度的电势当作“惰性电子对强度”排行榜。
+
+---
+
 ## 8. 两组代表性比较
 
 ### 8.1 Tl(I)与Tl(III)

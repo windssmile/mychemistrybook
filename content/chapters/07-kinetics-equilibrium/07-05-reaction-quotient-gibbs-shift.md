@@ -472,6 +472,22 @@ Q'=\lambda^{-2}Q<Q
 
 ---
 
+### 积分van ’t Hoff：在相邻温区估算
+
+温区内\(\Delta_\mathrm rH^\circ\)近似不变时：
+
+\[
+\ln\frac{K_2}{K_1}=-\frac{\Delta_\mathrm rH^\circ}{R}\left(\frac1{T_2}-\frac1{T_1}\right).
+\]
+
+题设\(K_1=10.0\)（300 K）、\(\Delta_\mathrm rH^\circ=-40.0\ \mathrm{kJ\,mol^{-1}}\)，
+310 K时\(\ln(K_2/K_1)=-0.517\)，故\(K_2=5.96\)。放热反应升温K下降，符合方向检查。
+微分式\(d\ln K/dT=\Delta_\mathrm rH^\circ(T)/(RT^2)\)不要求焓不变；定焓假设用于上述积分。
+合成氨的平衡/速率/催化分工见[14.2](../14-nitrogen-oxygen-groups/14-02-nitrogen-ammonia-ammonium-nitrides.md)，
+不可把298 K数据不加修正外推成工业高压精确组成。
+
+---
+
 ## 9. 加入惰性气体
 
 ### 9.1 恒温恒容

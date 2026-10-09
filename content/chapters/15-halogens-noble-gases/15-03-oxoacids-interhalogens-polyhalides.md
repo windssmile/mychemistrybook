@@ -249,6 +249,16 @@ F(+1)次卤酸类比；常规基础教材不把它列为\(\ce{HOCl}\)同族趋�
 
 ---
 
+### HOCl分布的数值检查
+
+25 ℃教学取\(K_a(\ce{HOCl})=2.9\times10^{-8}\)，即pKa约7.54，
+[数据来源](https://openstax.org/books/chemistry-2e/pages/h-ionization-constants-of-weak-acids)。
+题设pH=7.00、仅考虑HOCl/OCl⁻且忽略活度修正，
+\(\alpha_\mathrm{HOCl}=h/(h+K_a)=0.775\)，OCl⁻占0.225；pH=8.00时HOCl仅占0.256。
+这说明酸碱分布变化，不等同消毒剂量或效果预测，也不能把pKa直接当作氧化电势。
+
+---
+
 ## 9. 次氯酸盐到氯酸盐：歧化网络
 
 15.1已见热浓碱总式：

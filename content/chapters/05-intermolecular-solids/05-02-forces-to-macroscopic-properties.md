@@ -305,6 +305,23 @@ p_\mathrm{vap}(T_\mathrm b)=p_\mathrm{ext}
 
 ---
 
+### 沸点证据与蒸气压计算
+
+标准大气压约101.325 kPa下，水、H₂S、H₂Se、H₂Te的沸点约为373.15、212.9、232.0、271 K。
+水明显偏离同族向下上升的简单趋势，支持氢键网络的重要性；不是仅凭相对分子质量就能排序。
+数据入口：[NIST水](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185&Mask=4)、
+[H₂S](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7783064&Mask=4)、
+[H₂Se](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7783075&Mask=4)、
+[H₂Te](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7783804&Mask=4)。
+
+**题设练习：** 水在373.15 K的蒸气压取101.325 kPa，温区内汽化焓近似40.7 kJ/mol，
+求外压80.0 kPa时沸点。由
+\(\ln(p_2/p_1)=-(\Delta H_\mathrm{vap}/R)(1/T_2-1/T_1)\)，
+得\(T_2\approx366.5\ \mathrm K\)（约93.4 ℃）。
+远离临界点、蒸气理想且汽化焓近似不变才适用，不作为高精度气象数据。
+
+---
+
 ## 6. 黏度：流动的阻力
 
 对Newton流体，动态黏度\(\eta\)可定义为剪切应力与垂直速度梯度之比。

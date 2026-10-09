@@ -220,6 +220,23 @@ Li原子小，第一电离能高于Na、K；若只看气相电离，似乎不应
 
 ---
 
+### Li的反常还原性：拆开三个数据层次
+
+| 量及定义 | Li / Li⁺ | Na / Na⁺ | K / K⁺ |
+|---|---:|---:|---:|
+| 气态原子第一电离能 / kJ·mol⁻¹（取整） | 520 | 496 | 419 |
+| 气态M⁺到水合M⁺的单离子水合焓 / kJ·mol⁻¹（约值） | −519 | −406 | −322 |
+| 25 ℃水溶液M⁺/M标准还原电势 / V，相对SHE | −3.040 | −2.71 | −2.931 |
+
+前两行取自[IIT Kanpur s区元素教学表](https://sathee.iitk.ac.in/sathee-neet/notes-class-11/chemistry/s-block-elements/)，
+电势取自[OpenStax标准电势表](https://openstax.org/books/chemistry-2e/pages/l-standard-electrode-half-cell-potentials)。
+单离子水合焓依赖拆分中性电解质数据的约定；此处沿用同表尺度作趋势比较，不能与别表单离子值随意拼接。
+
+Li的气相电离最耗能，但Li⁺的水合也最放热，说明水溶液还原性不能只看电离能。
+完整循环还含金属原子化等项；电势由自由能而非仅焓决定，所以不能用两行相加精确重建第三行。
+
+---
+
 ## 6. 第1族金属与水
 
 代表反应：

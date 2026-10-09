@@ -406,6 +406,23 @@ E^\circ_\mathrm{overall}
 
 ---
 
+### 用两个银电对反求溶度积
+
+取[10.2主表](./10-02-galvanic-cell-electrode-potential.md)的数据：
+AgCl/Ag还原减去Ag⁺/Ag还原，得到\(\ce{AgCl(s) -> Ag+ + Cl-}\)。
+按各步\(\Delta G^\circ=-nFE^\circ\)相加：
+
+\[
+\Delta_\mathrm rG^\circ=F(0.7996-0.22233),\quad
+\log_{10}K_\mathrm{sp}=-\frac{0.57727}{0.05916}=-9.758,
+\quad K_\mathrm{sp}\approx1.75\times10^{-10}.
+\]
+
+反向沉淀的K约\(5.72\times10^9\)。这说明K很小与很大可以是同一平衡的相反写法；
+常见教学取值\(1.8\times10^{-10}\)与此在舍入精度内相容。
+
+---
+
 ## 10. 标准状态不等于实际状态
 
 \[

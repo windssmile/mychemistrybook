@@ -423,6 +423,23 @@ Nernst方程仍只使用所写自由物种活度。若配体强烈稳定\(\ce{Ox
 
 ---
 
+### 配位移位：两种氧化态都要入账
+
+对\(\ce{Ox + e- -> Red}\)，若都形成同配位数\(\ce{OxL_m}\)、\(\ce{RedL_m}\)，
+累积形成常数分别\(\beta_\mathrm{Ox}\)、\(\beta_\mathrm{Red}\)，且忽略其他物种，
+
+\[
+E^{\circ\prime}=E^\circ-0.05916\log_{10}\frac{\beta_\mathrm{Ox}}{\beta_\mathrm{Red}}\quad(298.15\ \mathrm K).
+\]
+
+作为Co(III/II)六氨配合物模型练习，**题设同介质**\(E^\circ=1.82\ \mathrm V\)、
+\(\beta_\mathrm{III}=10^{33}\)、\(\beta_\mathrm{II}=10^5\)，则\(E^{\circ\prime}=0.164\ \mathrm V\)。
+这是说明相对稳定作用的设定值，不是把酸性水合Co电势与另一介质的实验形成常数直接拼算。
+若还原态结合更强，移动方向相反；配位不必然降低电势。
+沉淀的对应计算见[10.3](./10-03-potential-gibbs-equilibrium.md)。
+
+---
+
 ## 12. 测量边界
 
 Nernst方程描述局部平衡或可逆电极电势。实际测量可能偏离，原因包括：

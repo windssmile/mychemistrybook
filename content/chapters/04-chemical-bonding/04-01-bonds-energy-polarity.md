@@ -447,6 +447,17 @@ NaCl和\(\ce{AlCl3}\)都由金属元素与Cl组成，但不能仅据此判为相
 
 ---
 
+### 把键焓估算算出数值
+
+对\(\ce{H2(g)+Cl2(g)->2HCl(g)}\)，取教学平均键焓H—H 436、Cl—Cl 243、H—Cl
+431 kJ/mol，则\(\Delta H\approx436+243-2(431)=-183\ \mathrm{kJ/mol}\)。
+以HCl(g)标准生成焓约−92.3 kJ/mol计算为−184.6 kJ/mol；差异来自平均/具体键焓、
+温度与舍入，不是Hess定律失效。HCl若为水溶液还需计入溶剂化过程。
+这些是气相断键焓，不是势阱底到解离极限的De；零点振动使D₀与De也不同。
+HCl(g)数据：[NIST](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7647010&Mask=1)。
+
+---
+
 ## 8. 常见误区
 
 ### 误区1：断键释放能量

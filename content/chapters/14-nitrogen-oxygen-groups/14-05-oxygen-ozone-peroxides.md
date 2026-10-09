@@ -329,6 +329,14 @@ F比O电负性更强，因此：
 
 ---
 
+### 与第12章共用振动证据
+
+K₂O₂和KO₂的固体Raman对照与具体来源统一见
+[12.3](../12-hydrogen-s-block/12-03-oxides-peroxides-superoxides-hydroxides.md)。
+读数据时先辨认样品，再比较峰位；“过氧键较弱”的定性模型不能替代谱峰归属和物态说明。
+
+---
+
 ## 9. \(\ce{H2O2}\)的结构：非平面的O—O单键分子
 
 \(\ce{H2O2}\)连接为：
@@ -412,6 +420,19 @@ F比O电负性更强，因此：
 - 不改变总反应式；
 - 不改变给定温度下平衡常数；
 - 不会把不守恒的式子“催化成正确”。
+
+---
+
+### 过氧化氢歧化的电势与K
+
+25 ℃酸性标准态下，取
+\(\ce{H2O2(aq) + 2H+ + 2e- -> 2H2O(l)}\)，E°=1.776 V；
+\(\ce{O2(g) + 2H+ + 2e- -> H2O2(aq)}\)，E°=0.695 V。
+两式相减得\(\ce{2H2O2(aq) -> 2H2O(l) + O2(g)}\)，n=2，
+\(E^\circ=1.081\ \mathrm V\)，\(\Delta G^\circ\approx-208.6\ \mathrm{kJ}\)（每2 mol H₂O₂），
+\(\log_{10}K=36.54\)。反应倍乘不倍乘电势，热力学有利也不排除动力学势垒。
+来源：[同一电势表](https://openstax.org/books/chemistry-2e/pages/l-standard-electrode-half-cell-potentials)。
+KO₂吸收CO₂的计量见[12.3](../12-hydrogen-s-block/12-03-oxides-peroxides-superoxides-hydroxides.md)。
 
 ---
 

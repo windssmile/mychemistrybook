@@ -484,7 +484,7 @@ T_*\approx
 若体系在恒温恒压下需要最少非膨胀功：
 
 \[
-w_{\mathrm{non\text{-}PV,min,on}
+w_{\mathrm{non\text{-}PV,min,on}}
 \ge\Delta G
 \]
 
@@ -496,6 +496,19 @@ w_{\mathrm{non\text{-}PV,min,on}
 \[
 \Delta S_\mathrm{univ}\ge0
 \]
+
+---
+
+### 耦合例：氧化铁与CO的氧转移
+
+对\(\ce{Fe2O3(s) + 3CO(g) -> 2Fe(s) + 3CO2(g)}\)，题设1000 K时
+\(\Delta_\mathrm rG^\circ=-20.0\ \mathrm{kJ\,mol^{-1}}\)（为练习指定的模型数据），
+纯固相活度取1、气体理想，有\(Q=(p_{\ce{CO2}}/p_{\ce{CO}})^3\)。
+分压各0.50 bar时\(Q=1\)，\(\Delta_\mathrm rG=-20.0\ \mathrm{kJ\,mol^{-1}}\)；
+若\(p_{\ce{CO2}}=0.80\)、\(p_{\ce{CO}}=0.20\ \mathrm{bar}\)，
+\(\Delta_\mathrm rG=-20.0+RT\ln64\approx+14.6\ \mathrm{kJ\,mol^{-1}}\)。
+氧从铁氧化物转移到CO把两个半过程实际连接起来；真实炉内还需考虑中间氧化物、碳沉积与动力学。
+热力学稳定与反应惰性的分工见[11.3](../11-coordination-chemistry/11-03-formation-constants-chelation.md)。
 
 ---
 

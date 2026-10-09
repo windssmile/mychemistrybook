@@ -311,7 +311,7 @@ A和D主要反映接触或加工痕迹，不能单独证明可用。
 15. 区分温度和热：哪一个是状态描述，哪一个表示能量传递？
 16. 两个同号电荷相互吸引还是排斥？
 17. 在相同力作用下，把物体沿力方向移动更远，做功怎样变化？
-18. 说出“压强增大”至少需要明确的一个条件或过程变量。
+18. 对固定物质的量的理想气体作恒温压缩：哪些量保持不变，体积与压强分别怎样变？
 
 ### 4.4 学习行为证据
 
@@ -342,7 +342,7 @@ A和D主要反映接触或加工痕迹，不能单独证明可用。
 
 - 第1、2、6题困难：第1.1、1.3、1.6需要慢速学习；
 - 第3～5题困难：先补比例、单位和科学计数法，再学习1.2、1.5、1.6；
-- 当前对应页面尚未发布时，把编号写入补给清单，学习到该处时使用“慢速路线”。
+- 现有入口：[1.1 化学式](../01-chemical-language/01-01-substances-formulas-naming.md)、[1.2 摩尔](../01-chemical-language/01-02-mole-particles-mass.md)、[1.3 计量](../01-chemical-language/01-03-equations-stoichiometry-extent.md)、[1.6 溶液](../01-chemical-language/01-06-solutions-concentration-aqueous-reactions.md)。
 
 </details>
 
@@ -379,10 +379,10 @@ A和D主要反映接触或加工痕迹，不能单独证明可用。
 13. \(v=\lambda\nu\)，其中\(v\)为波速，\(\lambda\)为波长，\(\nu\)为频率。
 14. 增大；关系为\(E=h\nu\)。
 15. 温度描述体系的热学状态；热是因温差跨越系统边界传递的能量，不是物体
-   “含有”的物质。
+   “含有”的物质，也不是体系储存的状态量。
 16. 排斥。
 17. 在力恒定且与位移同向的简化情形下，\(W=Fs\)，距离越大，功越大。
-18. 例如说明体积是否改变、物质的量和温度是否固定，或说明是外界压强还是体系压强。
+18. 物质的量和温度保持不变，体积减小、压强增大；依据是恒定n、T时pV不变。
 
 分流建议：
 
@@ -402,6 +402,33 @@ A和D主要反映接触或加工痕迹，不能单独证明可用。
 - 来源与推断混淆：在笔记中分设“来源事实”“我的推断”“待核对”；
 - 安全判断不足：不把线上文字当作实验授权，涉及操作时以正规实验课程、
   指导教师、机构规程和安全资料为准。
+
+---
+
+### 补给站：四个最小诊断与答案
+
+先自行尝试，再展开。这里只补本书实际使用的工具，不替代系统数学或物理课程。
+
+1. 已知\(\log_{10}K=3\)，求\(\ln K\)。
+2. \(\exp(-kt)=0.25\)，且\(k=0.100\ \mathrm{s^{-1}}\)，求t。
+3. 浓度对时间图上，10.0 s内浓度由0.200降到0.150 mol/L，割线斜率是多少？
+4. 0.0100 mol \(\ce{Al2(SO4)3}\)对应多少摩尔硫酸根？
+
+<details markdown="1"><summary>提示</summary>
+
+用\(\ln K=\ln(10)\log_{10}K\)；等式两侧取对数；斜率必须带单位；最后一题先读括号外下标。
+</details>
+<details markdown="1"><summary>思路与答案</summary>
+
+1. \(3\ln10=6.908\)，两种对数只差固定倍数。
+2. \(t=-\ln(0.25)/0.100=13.9\ \mathrm s\)。
+3. \((0.150-0.200)/10.0=-0.00500\ \mathrm{mol\,L^{-1}\,s^{-1}}\)。
+4. \(3(0.0100)=0.0300\ \mathrm{mol}\)，末尾零保留输入精度。
+
+错在1、2则补对数/指数互逆；错在3则补单位与图像；错在4返回1.1、1.2。
+物理入口：[2.1 波与光子](../02-atomic-structure/02-01-photons-atomic-spectra.md)、
+[6.1 热与功](../06-thermochemistry-thermodynamics/06-01-system-state-heat-work-internal-energy.md)。
+</details>
 
 ---
 
@@ -754,7 +781,7 @@ A和D主要反映接触或加工痕迹，不能单独证明可用。
 
 - [Roediger & Karpicke (2006), Test-Enhanced Learning](https://doi.org/10.1111/j.1467-9280.2006.01693.x)
 - [Cepeda et al. (2006), Distributed Practice in Verbal Recall Tasks](https://doi.org/10.1037/0033-2909.132.3.354)
-- [Vosniadou et al. (2021), Self-regulatory instruction in chemistry education](https://doi.org/10.1039/C9RP00297A)
+- [Kadioglu-Akbulut C. 与 Uzuntiryaki-Kondakci E. (2021), Implementation of self-regulatory instruction to promote students’ achievement and learning strategies in the high school chemistry classroom, 22, 12–29](https://doi.org/10.1039/C9RP00297A)
 
 科学诚信与安全边界参考：
 

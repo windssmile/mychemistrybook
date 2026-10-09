@@ -565,7 +565,7 @@ r=\frac{408}{2\sqrt2}\ \mathrm{pm}\approx144\ \mathrm{pm}
 =
 \frac{4(107.9)}
 {(6.022\times10^{23})(4.08\times10^{-8}\ \mathrm{cm})^3}
-\approx10.5\ \mathrm{g\,cm^{-3}}
+\approx10.6\ \mathrm{g\,cm^{-3}}
 \]
 
 计算假定单原子FCC常规胞、给定平均晶格参数、每格点完全占据，并忽略缺陷和热膨胀

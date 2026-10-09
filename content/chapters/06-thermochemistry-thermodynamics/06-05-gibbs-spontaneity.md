@@ -473,7 +473,7 @@ T_\mathrm m
 在恒温恒压可逆过程中，体系Gibbs能降低的绝对值给出可输出的最大非膨胀功：
 
 \[
-w_{\mathrm{non\text{-}PV,max,by}
+w_{\mathrm{non\text{-}PV,max,by}}
 =-\Delta G
 \]
 
@@ -481,11 +481,21 @@ w_{\mathrm{non\text{-}PV,max,by}
 相应可逆非膨胀功写为：
 
 \[
-w_{\mathrm{non\text{-}PV,rev,on}
+w_{\mathrm{non\text{-}PV,rev,on}}
 =\Delta G
 \]
 
 符号必须连同“由谁对谁做功”一起说明。实际不可逆过程可输出的有用功小于此上限。
+
+---
+
+### 氢氧燃料电池的最大电功
+
+题设298.15 K，\(\ce{H2(g) + 1/2O2(g) -> H2O(l)}\)的
+\(\Delta_\mathrm rG^\circ=-237.1\ \mathrm{kJ\,mol^{-1}}\)，基准是每摩尔H₂。
+可逆定温定压过程对外最大非膨胀功为+237.1 kJ/mol；外界对体系的功为−237.1 kJ/mol。
+这里\(n=2\)，由\(E^\circ=-\Delta_\mathrm rG^\circ/(nF)\)得约1.229 V。
+实际放电有损耗，产水若为气态也必须换数据。详见[10.3](../10-redox-electrochemistry/10-03-potential-gibbs-equilibrium.md)。
 
 ---
 
@@ -738,7 +748,7 @@ w_{\mathrm{non\text{-}PV,rev,on}
 最多输出：
 
 \[
-w_{\mathrm{non\text{-}PV,max,by}
+w_{\mathrm{non\text{-}PV,max,by}}
 =-\Delta G
 =20\ \mathrm{kJ}
 \]

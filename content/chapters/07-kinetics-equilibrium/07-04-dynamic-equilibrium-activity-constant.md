@@ -242,6 +242,22 @@ a_i\approx\frac{c_i}{c^\circ}
 
 ---
 
+### 有量纲传统常数与无量纲常数
+
+理想气体\(\ce{N2O4(g) <=> 2NO2(g)}\)，题设某温度平衡分压分别0.40、0.20 bar，
+\(p^\circ=1\ \mathrm{bar}\)，故\(K_p^\circ=(0.20/1)^2/(0.40/1)=0.100\)。
+一般\(p_i=c_iRT\)，所以
+
+\[
+K_p^\circ=K_c^\circ\left(\frac{RTc^\circ}{p^\circ}\right)^{\Delta n_g}.
+\]
+
+若传统\(\widetilde K_p=\prod p_i^{\nu_i}\)、\(\widetilde K_c=\prod c_i^{\nu_i}\)，
+才写\(\widetilde K_p=\widetilde K_c(RT)^{\Delta n_g}\)，此时单位随反应计量变化。
+不能把这两种定义交叉套用。
+
+---
+
 ## 5. 气体的活度
 
 真实气体用逸度\(f_i\)表示：

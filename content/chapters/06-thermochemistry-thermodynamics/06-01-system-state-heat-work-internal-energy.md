@@ -374,6 +374,15 @@ q=-400\ \mathrm J,\qquad w=+150\ \mathrm J
 
 ---
 
+### 同初末态，不同膨胀功
+
+1.00 mol理想气体在300 K从10.0 L等温膨胀至20.0 L。按“外界对体系做功为正”：
+一步对恒外压\(p_\mathrm{ext}=nRT/V_2\)膨胀，\(w=-p_\mathrm{ext}(V_2-V_1)=-1.25\ \mathrm{kJ}\)；
+可逆等温路径\(w=-nRT\ln(V_2/V_1)=-1.73\ \mathrm{kJ}\)。两者\(\Delta U=0\)，
+故吸热分别为+1.25、+1.73 kJ。相同终态保证内能差相同，不保证q、w相同。
+
+---
+
 ## 9. 压力—体积功
 
 气体推动面积为\(A\)的活塞移动距离\(\mathrm dx\)。环境压力\(p_\mathrm{ext}\)产生
@@ -728,6 +737,12 @@ w=-p_\mathrm{ext}\Delta V=0
 
 ### 练习9
 
+<details markdown="1"><summary>提示</summary>
+
+循环回到初态，先确定内能净变化，再使用本书做功符号。
+
+</details>
+
 <details markdown="1">
 <summary>完整答案</summary>
 
@@ -760,6 +775,12 @@ q=-w=+2.5\ \mathrm{kJ}
 </details>
 
 ### 练习12
+
+<details markdown="1"><summary>提示</summary>
+
+先由路径A求状态量变化，再把同一变化代入路径B；不能令两条路径的热或功相等。
+
+</details>
 
 <details markdown="1">
 <summary>完整答案</summary>

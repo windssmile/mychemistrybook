@@ -383,6 +383,16 @@ Xe周围不只有四个成键域，还有两个孤对，总域数为6，电子�
 
 ---
 
+### 几何类型正确，不等于键角能算准
+
+气相H₂S的H—S—H角约92.1°，PH₃的H—P—H角约93.3°；
+VSEPR仍分别给弯曲与三角锥，但不能从AX₂E₂、AX₃E直接推出精确角度或相同sp³混合。
+这两个例子显示杂化标签的定量局限，不表示VSEPR连基本几何也全错。
+来源：[NIST H₂S](https://cccbdb.nist.gov/exp2x.asp?casno=7783064&charge=0)、
+[NIST PH₃](https://cccbdb.nist.gov/exp2x.asp?casno=7803512&charge=0)。
+
+---
+
 ## 9. VSEPR能做什么、不能做什么
 
 ### 能做

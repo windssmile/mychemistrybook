@@ -317,6 +317,16 @@ q\left(\frac1{T_c}-\frac1{T_h}\right)>0
 
 ---
 
+### 过冷水冻结：熵要沿可逆路径计算
+
+题设1 mol水在263.15 K冻结，取熔点273.15 K、熔化焓6.01 kJ/mol，
+在这10 K温区**忽略液水与冰的热容差**。用加热到熔点、可逆冻结、冷却冰的路径，
+\(\Delta S_\mathrm{sys}\approx-6010/273.15=-22.0\ \mathrm{J\,K^{-1}}\)。
+恒温环境获得约6010 J，\(\Delta S_\mathrm{surr}\approx6010/263.15=22.8\ \mathrm{J\,K^{-1}}\)，
+总熵约增加0.84 J/K。若需精确值，应把两段热容积分与冻结焓的温度修正一并纳入。
+
+---
+
 ## 8. 加热或冷却的熵变
 
 若过程在恒压、无相变，且\(C_p\)近似恒定：
@@ -838,6 +848,13 @@ S=k\ln(W_1W_2)=k\ln W_1+k\ln W_2=S_1+S_2
 =2S^\circ(\ce{SO3(g)})
 -[2S^\circ(\ce{SO2(g)})+S^\circ(\ce{O2(g)})]
 \]
+
+取298.15 K、标准压力1 bar的气相标准摩尔熵教学数据（J/(mol·K)）：
+SO₃ 256.8、SO₂ 248.2、O₂ 205.2，则\(2(256.8)-2(248.2)-205.2=-188.0\)。
+单位是J/(mol反应·K)，对应\(\ce{2SO2(g)+O2(g)->2SO3(g)}\)的写法。
+数据入口：[NIST SO₃](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7446119&Mask=1)、
+[SO₂](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7446095&Mask=1)、
+[O₂](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7782447&Mask=1)。
 
 </details>
 

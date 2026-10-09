@@ -350,6 +350,35 @@ Be、Mg、Ca燃烧通常以普通氧化物为主要产物：
 
 ---
 
+### 氢氧化物的同计量比较
+
+25 ℃教学表中，无水Mg(OH)₂(s)、Ca(OH)₂(s)的Ksp分别取8.9×10⁻¹²与1.3×10⁻⁶，
+[数据来源](https://openstax.org/books/chemistry-2e/pages/j-solubility-products)。
+同用\(\ce{M(OH)2(s)<=>M^2+ +2OH-}\)，纯水理想近似\(s=(Ksp/4)^{1/3}\)，
+得到Mg盐约1.31×10⁻⁴ mol/L、Ca盐约6.88×10⁻³ mol/L。
+这是同计量的比较；尤其较高浓度的Ca体系要注意活度修正，不能把不同水合固相或不同计量盐混排。
+O—O振动峰随自由离子/具体盐和晶格环境变化，不能把842或770 cm⁻¹任选一个当作所有过氧化物的固定值。
+
+---
+
+### 有条件的O—O振动数据
+
+下面保留具体样品名称，而不把峰位写成自由阴离子的普适常数。
+
+| 研究中指认的固相 | O—O相关Raman峰 / cm⁻¹ |
+|---|---:|
+| 过氧化钾K₂O₂ | 760 |
+| 超氧化钾KO₂ | 1143 |
+
+来源：[*Designing High-Donicity Anions for Rechargeable Potassium Superoxide/Peroxide Batteries*](https://d-nb.info/1279125888/34)，
+及[另一研究的样品对照数据](https://www.rsc.org/suppdata/d3/fd/d3fd00085k/d3fd00085k1.pdf)。
+这是该研究固体样品的谱峰指认；不能把760、770、842 cm⁻¹当成同一条件下可随意替换的精密常数。
+相同O原子质量下，更高伸缩频率通常支持更大的有效力常数，但晶格环境与振动耦合仍需考虑。
+气相O₂键长约120.8 pm的数据见[4.7](../04-chemical-bonding/04-07-homonuclear-diatomic-molecular-orbitals.md)，
+不要把它与未注明盐种的O₂²⁻键长直接当作完全可比实验。
+
+---
+
 ## 12. 第2族氢氧化物
 
 向下：

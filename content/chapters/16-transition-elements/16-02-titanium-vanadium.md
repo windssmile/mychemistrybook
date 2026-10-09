@@ -334,6 +334,24 @@ d^0\rightarrow d^1\rightarrow d^2\rightarrow d^3
 
 ---
 
+### 钒半反应与还原剂选择
+
+25 ℃酸性标准参考、SHE，教学舍入：
+
+| 还原半反应 | E° / V |
+|---|---:|
+| \(\ce{VO2+ + 2H+ + e- -> VO^2+ + H2O}\) | +1.00 |
+| \(\ce{VO^2+ + 2H+ + e- -> V^3+ + H2O}\) | +0.34 |
+| \(\ce{V^3+ + e- -> V^2+}\) | −0.26 |
+
+第一行VO₂⁺含两个O，第二种VO²⁺只含一个O；氧和质子数必须写清。
+若某供电子电对的标准还原电势为0.00 V，在同标准条件下可热力学还原前两步，
+不能由它自发完成第三步；实际还要代入活度、pH并检查动力学。
+[数据入口](https://openstax.org/books/chemistry-2e/pages/l-standard-electrode-half-cell-potentials)。
+TiO₂的晶型/带隙表与吸收门槛边界统一见[5.6](../05-intermolecular-solids/05-06-solid-types-defects-bands.md)。
+
+---
+
 ## 11. V(V)物种：pH和浓度共同控制
 
 V(V)为d\(^{0}\)，在含O环境中稳定。但它不是一个从强酸到强碱都保持不变的

@@ -234,7 +234,7 @@ E_a
 
 \[
 \boxed{
-E_a\approx44.1\ \mathrm{kJ\,mol^{-1}}
+E_a\approx44.2\ \mathrm{kJ\,mol^{-1}}
 }
 \]
 
@@ -478,6 +478,17 @@ v_\mathrm{exp}=k[\ce{NO2}][\ce{CO}]
 简单整数幂律。
 
 三者共同点不是“催化剂把反应变放热”，而是提供不同动力学路径。
+
+---
+
+### 具名催化体系与指数因子的边界
+
+Fe基合成氨见[14.2](../14-nitrogen-oxygen-groups/14-02-nitrogen-ammonia-ammonium-nitrides.md)，
+V₂O₅相关接触法循环见[16.2](../16-transition-elements/16-02-titanium-vanadium.md)，
+二者都改变可达路径和速率，不改变给定温度总反应的K。
+Arrhenius中的\(e^{-E_a/(RT)}\)是该模型的指数因子；
+三维Maxwell–Boltzmann分布还含能量相关的前因子，其阈值以上概率须积分完整分布，
+不能把该指数直接称作精确尾面积。
 
 ---
 

@@ -531,26 +531,9 @@ Frost图
 
 ---
 
-## 18. 全章收束
+## 章末复习入口
 
-第10章把电子转移统一为：
-
-\[
-\boxed{
-\text{氧化态与电子计量}
-\rightarrow
-\text{电极与电池}
-\rightarrow
-E,\Delta G,K
-\rightarrow
-\text{Nernst实际条件}
-\rightarrow
-\text{电解、腐蚀与多氧化态图}
-}
-\]
-
-下一步完成本章知识地图、综合练习和章节测验，并回看第9章的沉淀耦合是否准确承接
-自由离子活度对电势的影响。
+完成本课后，进入[本章复习、综合练习与答案](./chapter-review.md)。
 
 ---
 

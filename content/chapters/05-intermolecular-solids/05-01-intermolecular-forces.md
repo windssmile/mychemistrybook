@@ -46,7 +46,7 @@ level: core
 - [4.5](../04-chemical-bonding/04-05-dipoles-molecular-polarity-evidence.md)的永久偶极、
   诱导偶极和极化率；
 - 4.1的核间势能最低点与短程排斥；
-- 8.1样章中Lewis酸碱的电子对供受只作背景，不在本课展开；
+- Lewis酸碱的电子对供受留作后学背景，见[8.1](../08-acid-base/08-01-models-structure-solvent.md)，不是本课必须先修；
 - 能判断分子几何和主要键极性。
 
 ### 3分钟诊断
@@ -443,6 +443,18 @@ H原子很小。当X—H强烈极化时：
 
 因此，大而易极化的非极性物种可能比小极性物种具有更高沸点；这不是“色散战胜
 偶极”的口号，而是全部相互作用与热力学共同作用的结果。
+
+---
+
+### 卤素数据不能被一个极性标签替代
+
+在约101.325 kPa下，Cl₂、Br₂、I₂沸点分别约239.1、332.0、457.4 K，
+HCl约188.1 K；来源为NIST各物种的相变数据：
+[Cl₂](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7782505&Mask=4)、
+[Br₂](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7726956&Mask=4)、
+[I₂](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7553562&Mask=4)、
+[HCl](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7647010&Mask=4)。
+非极性I₂沸点远高于极性HCl，说明可极化性和色散等因素必须一起考虑。
 
 ---
 

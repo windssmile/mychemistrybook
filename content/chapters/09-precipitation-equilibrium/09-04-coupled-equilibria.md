@@ -409,6 +409,21 @@ s=\sqrt{\frac{10^{-12}}{0.0100}}
 
 ---
 
+### 接口实例：自由配体不能偷换成总配体
+
+AgCl—氨例统一见[16.5](../16-transition-elements/16-05-copper-silver.md)，再加入质子化与消耗的完整解见
+[18.3](../18-integration-learning-paths/18-03-coupled-aqueous-equilibria.md)。
+在无其他银配合物模型中银副反应系数为\(1+\beta_2[\ce{NH3}]^2\)，
+此处必须用自由NH₃，不是NH₃、NH₄⁺和配位氨的总和。
+
+CaCO₃与酸耦合可写\(\ce{CaCO3(s)+H+ <=> Ca^2+ + HCO3-}\)，
+总K为\(K_\mathrm{sp}/K_{a2}\)。题设方解石模型Ksp=3.3×10⁻⁹、Ka₂=4.7×10⁻¹¹，
+得K约70；给定活度aCa²⁺=aHCO₃⁻=10⁻³、aH⁺=10⁻⁴时Q=0.010<K，正向有利。
+有限酸量下应再联立碳、钙守恒和电荷平衡，不能把固定pH当作免费无限酸储库。
+碳酸定义见[13.4](../13-boron-carbon-groups/13-04-carbon-allotropes-oxides-carbonates.md)。
+
+---
+
 ## 10. 两性氢氧化物
 
 某些金属氢氧化物在酸中因\(\ce{OH-}\)被消耗而溶解，也可能在强碱中因形成可溶羟基
@@ -568,26 +583,9 @@ C_{X,\mathrm T}
 
 ---
 
-## 17. 全章收束
+## 章末复习入口
 
-第9章的统一主线是：
-
-\[
-\boxed{
-\text{写固相反应}
-\rightarrow
-K_\mathrm{sp}
-\rightarrow
-Q_\mathrm{sp}/K_\mathrm{sp}
-\rightarrow
-\text{自由离子与守恒}
-\rightarrow
-\text{副反应和相条件}
-}
-\]
-
-下一步完成章末知识地图、综合练习和章节测验，并回看第8章是否充分说明了pH与酸碱
-物种分布对后续沉淀平衡的接口。
+完成本课后，进入[本章复习、综合练习与答案](./chapter-review.md)。
 
 ---
 

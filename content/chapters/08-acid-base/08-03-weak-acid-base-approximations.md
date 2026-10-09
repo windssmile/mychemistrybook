@@ -236,7 +236,7 @@ x=1.33\times10^{-3}\ \mathrm{mol\,L^{-1}}
 
 \[
 \boxed{
-\mathrm{pH}\approx2.876
+\mathrm{pH}=-\log_{10}(0.001332670973)\approx2.875
 }
 \]
 
@@ -246,6 +246,24 @@ x=1.33\times10^{-3}\ \mathrm{mol\,L^{-1}}
 \frac{x}{C_a}\times100\%
 \approx1.33\%
 \]
+
+---
+
+### 具名弱酸与常数查表
+
+下表为25 ℃水溶液教学近似，浓度代活度仅适用于所用稀溶液模型，来源：
+[OpenStax酸常数表](https://openstax.org/books/chemistry-2e/pages/h-ionization-constants-of-weak-acids)。
+
+| 平衡的酸 | Ka | 用法 |
+|---|---:|---|
+| CH₃COOH | 1.8×10⁻⁵ | 可对应本节0.100 mol/L二次解，保留保护位 |
+| HF | 6.4×10⁻⁴ | 电离比例可能使小x近似失败 |
+| HCN | 4.9×10⁻¹⁰ | 极稀时检查水的贡献 |
+| B(OH)₃ | 5.4×10⁻¹⁰ | Lewis水解生成B(OH)₄⁻，见13.2 |
+
+**HF例：** C=0.0100 mol/L，忽略水、活度及其他含氟配位物种，
+二次式\(x^2/(C-x)=6.4\times10^{-4}\)给x=0.00223 mol/L、pH约2.65。
+电离约22.3%，小x近似不合格；该简化不能外推浓HF。
 
 ---
 

@@ -347,6 +347,17 @@ N、O作为第二周期元素尺寸小，不能形成同样的稳定高配位环
 
 ---
 
+### 跨章数据入口
+
+H₂O/H₂S/H₂Se/H₂Te的同压力沸点表见[5.2](../05-intermolecular-solids/05-02-forces-to-macroscopic-properties.md)，
+H₂S/PH₃气相键角见[4.4](../04-chemical-bonding/04-04-vsepr-molecular-geometry.md)。
+**数据题：** 水比H₂S轻却沸点高，能否只用色散大小解释？不能，还需水的氢键网络；
+向下到H₂Se/H₂Te的趋势又提示色散和可极化性。氢化物分类回看
+[12.1](../12-hydrogen-s-block/12-01-hydrogen-isotopes-hydrides.md)，氢键定义回看
+[5.1](../05-intermolecular-solids/05-01-intermolecular-forces.md)。
+
+---
+
 ## 11. 标准推理示例
 
 ### 例1：比较\(\ce{NH3}\)与\(\ce{PH3}\)碱性

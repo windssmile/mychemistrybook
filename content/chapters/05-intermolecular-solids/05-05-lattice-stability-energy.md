@@ -311,6 +311,24 @@ Born–Landé模型假定：
 
 ---
 
+### Born–Landé数值例：先固定能量定义
+
+采用NaCl型理想点离子模型，题设最近邻距离\(r_0=0.281\ \mathrm{nm}\)、
+Madelung常数1.74756、Born指数9；\(N_Ae^2/(4\pi\varepsilon_0)=138.935\ \mathrm{kJ\,nm\,mol^{-1}}\)。
+
+\[
+\Delta U_\mathrm{latt,form}=-\frac{1.74756(138.935)}{0.281}\left(1-\frac19\right)
+\approx-768\ \mathrm{kJ\,mol^{-1}}.
+\]
+
+这是静态模型的晶格**内能**，不是298 K实测晶格焓。形成晶格消耗2 mol气态离子，
+若在同温理想气体近似下换算，\(\Delta H=\Delta U-2RT\)；还须统一温度与热运动修正，
+才能和[6.3 Born–Haber循环](../06-thermochemistry-thermodynamics/06-03-hess-formation-born-haber.md)比较。
+不能把未统一口径的差值全部归因于共价性。以最近邻距离为基准的1:1晶体，CsCl型常数约1.76267；
+仅这两个几何数值不足以决定哪一真实盐更稳定。
+
+---
+
 ## 7. 三个主要比较维度
 
 ### 7.1 电荷效应
