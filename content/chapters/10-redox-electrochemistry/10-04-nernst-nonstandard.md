@@ -435,6 +435,9 @@ E^{\circ\prime}=E^\circ-0.05916\log_{10}\frac{\beta_\mathrm{Ox}}{\beta_\mathrm{R
 作为Co(III/II)六氨配合物模型练习，**题设同介质**\(E^\circ=1.82\ \mathrm V\)、
 \(\beta_\mathrm{III}=10^{33}\)、\(\beta_\mathrm{II}=10^5\)，则\(E^{\circ\prime}=0.164\ \mathrm V\)。
 这是说明相对稳定作用的设定值，不是把酸性水合Co电势与另一介质的实验形成常数直接拼算。
+作对照，实测\(\ce{[Co(NH3)6]^3+/[Co(NH3)6]^2+}\)的标准电势约+0.1 V
+（[Harvey电势附表](https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_(Harvey)/16%3A_Appendix/16.13%3A_Standard_Reduction_Potentials)），
+模型给出的数量级与方向正确，0.164 V不是实测值。
 若还原态结合更强，移动方向相反；配位不必然降低电势。
 沉淀的对应计算见[10.3](./10-03-potential-gibbs-equilibrium.md)。
 

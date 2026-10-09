@@ -347,7 +347,7 @@ d^0\rightarrow d^1\rightarrow d^2\rightarrow d^3
 第一行VO₂⁺含两个O，第二种VO²⁺只含一个O；氧和质子数必须写清。
 若某供电子电对的标准还原电势为0.00 V，在同标准条件下可热力学还原前两步，
 不能由它自发完成第三步；实际还要代入活度、pH并检查动力学。
-[数据入口](https://openstax.org/books/chemistry-2e/pages/l-standard-electrode-half-cell-potentials)。
+数据取自[Harvey《Analytical Chemistry 2.1》标准还原电势附表](https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_(Harvey)/16%3A_Appendix/16.13%3A_Standard_Reduction_Potentials)（1.000、0.337、−0.255 V，此处舍入）。
 TiO₂的晶型/带隙表与吸收门槛边界统一见[5.6](../05-intermolecular-solids/05-06-solid-types-defects-bands.md)。
 
 ---

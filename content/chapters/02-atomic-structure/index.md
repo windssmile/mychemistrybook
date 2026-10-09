@@ -61,15 +61,15 @@ estimated_core_time: "6个核心单元"
 
 ## 核心单元
 
-| 单元 | 标题 | 状态 |
-|---|---|---|
-| 2.1 | [光子与原子光谱](./02-01-photons-atomic-spectra.md) | 初稿完成 |
-| 2.2 | [氢原子的玻尔模型](./02-02-bohr-model-hydrogen.md) | 初稿完成 |
-| 2.3 | [物质波与不确定性](./02-03-matter-waves-uncertainty.md) | 初稿完成 |
-| 2.4 | [波函数、轨道与量子数](./02-04-wavefunctions-orbitals-quantum-numbers.md) | 初稿完成 |
-| 2.5 | [轨道形状、节点与径向分布](./02-05-orbital-shapes-nodes-radial-distribution.md) | 初稿完成 |
-| 2.6 | [多电子原子、电子排布与磁性](./02-06-electron-configurations-magnetism.md) | 初稿完成 |
-| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) | 初稿完成 |
+| 单元 | 标题 |
+|---|---|
+| 2.1 | [光子与原子光谱](./02-01-photons-atomic-spectra.md) |
+| 2.2 | [氢原子的玻尔模型](./02-02-bohr-model-hydrogen.md) |
+| 2.3 | [物质波与不确定性](./02-03-matter-waves-uncertainty.md) |
+| 2.4 | [波函数、轨道与量子数](./02-04-wavefunctions-orbitals-quantum-numbers.md) |
+| 2.5 | [轨道形状、节点与径向分布](./02-05-orbital-shapes-nodes-radial-distribution.md) |
+| 2.6 | [多电子原子、电子排布与磁性](./02-06-electron-configurations-magnetism.md) |
+| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) |
 
 ## 本章不负责
 
@@ -79,6 +79,7 @@ estimated_core_time: "6个核心单元"
 - 多电子原子的高精度能级计算；
 - 分子轨道和配位场理论。
 
-章末知识地图、综合练习和测验已完成。2.1～2.6已通过首轮章内整体复核，并已在
-第3章周期趋势完成后回看穿透与轨道能量；后续在第4章成键和第11章配位化学写完后，
-还会继续回看价电子与磁性边界。
+!!! note "本章状态"
+
+    首轮自学稿，已按两轮独立评审修订；尚未完成正式科学审校与目标读者试学。
+    页内估时未按修订新增内容重新校准，仅供参考。说明见[课程说明](../../course-guide.md)。

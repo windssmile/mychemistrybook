@@ -68,15 +68,15 @@ estimated_core_time: "6个核心单元"
 
 ## 核心单元
 
-| 单元 | 标题 | 状态 |
-|---|---|---|
-| 14.1 | [第15、16族趋势：多重键与多氧化态](./14-01-trends-multiple-bonds-oxidation-states.md) | 初稿完成 |
-| 14.2 | [N₂、氨、铵盐与氮化物](./14-02-nitrogen-ammonia-ammonium-nitrides.md) | 初稿完成 |
-| 14.3 | [氮氧化物、硝酸与氮循环](./14-03-nitrogen-oxides-nitric-acid-cycle.md) | 初稿完成 |
-| 14.4 | [磷及较重氮族元素](./14-04-phosphorus-heavier-pnictogens.md) | 初稿完成 |
-| 14.5 | [O₂、O₃与过氧化物](./14-05-oxygen-ozone-peroxides.md) | 初稿完成 |
-| 14.6 | [硫、硫化物、氧化物与含氧酸](./14-06-sulfur-sulfides-oxides-oxoacids.md) | 初稿完成 |
-| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) | 章内复核完成 |
+| 单元 | 标题 |
+|---|---|
+| 14.1 | [第15、16族趋势：多重键与多氧化态](./14-01-trends-multiple-bonds-oxidation-states.md) |
+| 14.2 | [N₂、氨、铵盐与氮化物](./14-02-nitrogen-ammonia-ammonium-nitrides.md) |
+| 14.3 | [氮氧化物、硝酸与氮循环](./14-03-nitrogen-oxides-nitric-acid-cycle.md) |
+| 14.4 | [磷及较重氮族元素](./14-04-phosphorus-heavier-pnictogens.md) |
+| 14.5 | [O₂、O₃与过氧化物](./14-05-oxygen-ozone-peroxides.md) |
+| 14.6 | [硫、硫化物、氧化物与含氧酸](./14-06-sulfur-sulfides-oxides-oxoacids.md) |
+| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) |
 
 ## 本章不负责
 
@@ -87,3 +87,8 @@ estimated_core_time: "6个核心单元"
 - 用“氧化态高”直接推出强氧化剂，或用“含H多”直接推出多元强酸。
 
 本章坚持“结构—物种—介质—反应”的顺序，以少数代表体系建立可迁移网络。
+
+!!! note "本章状态"
+
+    首轮自学稿，已按两轮独立评审修订；尚未完成正式科学审校与目标读者试学。
+    页内估时未按修订新增内容重新校准，仅供参考。说明见[课程说明](../../course-guide.md)。

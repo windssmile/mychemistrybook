@@ -84,15 +84,15 @@ estimated_core_time: "6个核心单元"
 
 ## 核心单元
 
-| 单元 | 标题 | 状态 |
-|---|---|---|
-| 7.1 | [反应速率、速率方程与级数](./07-01-rate-law-order.md) | 初稿完成 |
-| 7.2 | [积分速率方程与半衰期](./07-02-integrated-rate-half-life.md) | 初稿完成 |
-| 7.3 | [温度、机理与催化](./07-03-temperature-mechanism-catalysis.md) | 初稿完成 |
-| 7.4 | [动态平衡、活度与平衡常数](./07-04-dynamic-equilibrium-activity-constant.md) | 初稿完成 |
-| 7.5 | [反应商、自由能与平衡移动](./07-05-reaction-quotient-gibbs-shift.md) | 初稿完成 |
-| 7.6 | [平衡组成与多重平衡策略](./07-06-equilibrium-composition-multiple.md) | 初稿完成 |
-| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) | 已完成并章内复核 |
+| 单元 | 标题 |
+|---|---|
+| 7.1 | [反应速率、速率方程与级数](./07-01-rate-law-order.md) |
+| 7.2 | [积分速率方程与半衰期](./07-02-integrated-rate-half-life.md) |
+| 7.3 | [温度、机理与催化](./07-03-temperature-mechanism-catalysis.md) |
+| 7.4 | [动态平衡、活度与平衡常数](./07-04-dynamic-equilibrium-activity-constant.md) |
+| 7.5 | [反应商、自由能与平衡移动](./07-05-reaction-quotient-gibbs-shift.md) |
+| 7.6 | [平衡组成与多重平衡策略](./07-06-equilibrium-composition-multiple.md) |
+| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) |
 
 ## 本章不负责
 
@@ -104,5 +104,9 @@ estimated_core_time: "6个核心单元"
 - 电极反应动力学与过电势；
 - 随机反应网络和数值动力学。
 
-7.1至7.6核心单元与章末复习已完成；第8章完成后又回看了活度、守恒、多重平衡和
-“先计量、后平衡”接口。酸碱实例确认通用框架能够连续落地。
+酸碱实例确认通用框架能够连续落地。
+
+!!! note "本章状态"
+
+    首轮自学稿，已按两轮独立评审修订；尚未完成正式科学审校与目标读者试学。
+    页内估时未按修订新增内容重新校准，仅供参考。说明见[课程说明](../../course-guide.md)。

@@ -61,14 +61,14 @@ estimated_core_time: "6个核心单元"
 
 ## 核心单元
 
-| 单元 | 标题 | 状态 |
-|---|---|---|
-| 1.1 | [物质、化学式与无机物命名](./01-01-substances-formulas-naming.md) | 初稿完成 |
-| 1.2 | [摩尔：连接粒子与宏观测量](./01-02-mole-particles-mass.md) | 初稿完成 |
-| 1.3 | [方程式、反应计量与反应进度](./01-03-equations-stoichiometry-extent.md) | 初稿完成 |
-| 1.4 | [限量试剂、纯度与产率](./01-04-limiting-purity-yield.md) | 初稿完成 |
-| 1.5 | [理想气体与分压](./01-05-ideal-gas-partial-pressure.md) | 初稿完成 |
-| 1.6 | [溶液、浓度与水溶液反应](./01-06-solutions-concentration-aqueous-reactions.md) | 初稿完成 |
+| 单元 | 标题 |
+|---|---|
+| 1.1 | [物质、化学式与无机物命名](./01-01-substances-formulas-naming.md) |
+| 1.2 | [摩尔：连接粒子与宏观测量](./01-02-mole-particles-mass.md) |
+| 1.3 | [方程式、反应计量与反应进度](./01-03-equations-stoichiometry-extent.md) |
+| 1.4 | [限量试剂、纯度与产率](./01-04-limiting-purity-yield.md) |
+| 1.5 | [理想气体与分压](./01-05-ideal-gas-partial-pressure.md) |
+| 1.6 | [溶液、浓度与水溶液反应](./01-06-solutions-concentration-aqueous-reactions.md) |
 
 完成六个单元后，请进入
 [第1章复习：从化学式到可测数量](./chapter-review.md)，统一检查化学表示、单位、
@@ -82,4 +82,7 @@ estimated_core_time: "6个核心单元"
 - 系统氧化数规则；
 - 配合物命名。
 
-第1章六个单元及章末复习初稿已完成，并已进行首轮章内整体复核。
+!!! note "本章状态"
+
+    首轮自学稿，已按两轮独立评审修订；尚未完成正式科学审校与目标读者试学。
+    页内估时未按修订新增内容重新校准，仅供参考。说明见[课程说明](../../course-guide.md)。

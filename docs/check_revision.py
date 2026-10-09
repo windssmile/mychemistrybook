@@ -27,7 +27,8 @@ check('弱酸盐pH', 14+math.log10(math.sqrt(1e-14/1.8e-5*.1)), 8.872364)
 check('H2SO4二次解pH', -math.log10(.01+(-.02+math.sqrt(.0008))/2), 1.849485)
 check('升温与相变kJ', (.378+6.01+7.524+40.7+.360), 54.972)
 check('熵变J/mol/K', 2*256.8-2*248.2-205.2, -188)
-check('Cu氨总常数', 1.78e4*2.30e3*9.77e2*63.1, 2.52386e12)
+check('Cu氨总常数', 10**(4.04+3.43+2.80+1.48), 5.62341e11)
+check('Cu氨相邻物种比', 10**1.48*0.0100, 0.301995)
 check('Ti吸收kJ/mol', 20300*.0119627, 242.843)
 check('AgCl电势反求Ksp', 10**(-(.7996-.22233)/.05916), 1.746e-10, .002)
 check('CuI歧化K', 10**((.521-.153)/.05916), 1.66e6, .01)
@@ -61,6 +62,34 @@ check('相对标准不确定度',math.sqrt(.01**2+.02**2+.005**2),.02291288)
 units=[p for p in CHAPTERS.glob('*/*.md') if re.match(r'\d\d-\d\d-',p.name)]
 assert len(units)==96, len(units)
 
+# 正文中的关键结果必须与上面复算一致：改动正文数值后此处会报错。
+text_expect = {
+    '01-chemical-language/01-02-*.md': ['132.144', '132.14'],
+    '01-chemical-language/chapter-review.md': ['2.995'],
+    '05-intermolecular-solids/05-03-*.md': ['7.84'],
+    '05-intermolecular-solids/chapter-review.md': ['10.6'],
+    '06-thermochemistry-thermodynamics/06-02-*.md': ['54.972'],
+    '07-kinetics-equilibrium/07-03-*.md': ['44.2'],
+    '08-acid-base/08-03-*.md': ['2.875'],
+    '08-acid-base/08-04-*.md': ['1.849', '8.872', '2.02'],
+    '10-redox-electrochemistry/10-03-*.md': ['1.75\\times10^{-10}'],
+    '10-redox-electrochemistry/10-04-*.md': ['0.164'],
+    '11-coordination-chemistry/11-03-*.md': ['5.62\\times10^{11}', '0.302', '2.51\\times10^{-7}'],
+    '11-coordination-chemistry/11-06-*.md': ['243'],
+    '13-boron-carbon-groups/13-05-*.md': ['9.1\\times10^{20}'],
+    '16-transition-elements/16-05-*.md': ['0.0553', '0.0498', '1.66\\times10^6'],
+    '16-transition-elements/16-06-*.md': ['8.43\\times10^{-3}'],
+    '18-integration-learning-paths/18-02-*.md': ['9.98', '1.91'],
+    '18-integration-learning-paths/18-03-*.md': ['2.22×10⁻⁴', '2.512×10⁻⁷', '0.001915', '0.004902'],
+    '18-integration-learning-paths/18-04-*.md': ['0.091393', '0.100114', '0.0229'],
+}
+missing=[]
+for pattern, values in text_expect.items():
+    files=list(CHAPTERS.glob(pattern)); assert len(files)==1, pattern
+    body=files[0].read_text()
+    missing += [(pattern, v) for v in values if v not in body]
+assert not missing, missing
+
 class Page(HTMLParser):
     def __init__(self,path):
         super().__init__();self.ids=set();self.links=[];self.feed(path.read_text())
@@ -87,4 +116,4 @@ for p,page in pages.items():
             errors.append((str(p),href,'anchor'))
 assert not errors, errors
 for name,value in checks:print(f'{name}: {value:.9g}')
-print(f'PASS: {len(checks)} numerical checks; {len(units)} core units; {len(pages)} HTML pages; {count} local links')
+print(f'PASS: {len(checks)} numerical checks; {sum(map(len,text_expect.values()))} manuscript values; {len(units)} core units; {len(pages)} HTML pages; {count} local links')

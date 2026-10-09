@@ -228,7 +228,8 @@ Li原子小，第一电离能高于Na、K；若只看气相电离，似乎不应
 | 气态M⁺到水合M⁺的单离子水合焓 / kJ·mol⁻¹（约值） | −519 | −406 | −322 |
 | 25 ℃水溶液M⁺/M标准还原电势 / V，相对SHE | −3.040 | −2.71 | −2.931 |
 
-前两行取自[IIT Kanpur s区元素教学表](https://sathee.iitk.ac.in/sathee-neet/notes-class-11/chemistry/s-block-elements/)，
+电离能取自[NIST原子电离能](https://www.nist.gov/pml/ground-levels-and-ionization-energies-neutral-atoms)（换算为kJ/mol后取整）；
+水合焓取自[Chemguide第1族与水反应的能量表](https://www.chemguide.co.uk/inorganic/group1/reacth2o.html)；
 电势取自[OpenStax标准电势表](https://openstax.org/books/chemistry-2e/pages/l-standard-electrode-half-cell-potentials)。
 单离子水合焓依赖拆分中性电解质数据的约定；此处沿用同表尺度作趋势比较，不能与别表单离子值随意拼接。
 

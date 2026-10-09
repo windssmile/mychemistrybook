@@ -55,13 +55,13 @@ estimated_core_time: "4个核心单元"
 
 ## 核心单元
 
-| 单元 | 标题 | 状态 |
-|---|---|---|
-| 18.1 | [陌生物种的结构—性质预测](./18-01-unknown-species-structure-property.md) | 初稿完成 |
-| 18.2 | [热力学、动力学与反应路径](./18-02-thermodynamics-kinetics-pathways.md) | 初稿完成 |
-| 18.3 | [酸碱、沉淀、氧化还原与配位综合](./18-03-coupled-aqueous-equilibria.md) | 初稿完成 |
-| 18.4 | [从实验数据到化学解释](./18-04-data-to-explanation-learning-paths.md) | 初稿完成 |
-| 章末 | [全书知识地图、综合诊断与后续路线](./chapter-review.md) | 章内复核完成 |
+| 单元 | 标题 |
+|---|---|
+| 18.1 | [陌生物种的结构—性质预测](./18-01-unknown-species-structure-property.md) |
+| 18.2 | [热力学、动力学与反应路径](./18-02-thermodynamics-kinetics-pathways.md) |
+| 18.3 | [酸碱、沉淀、氧化还原与配位综合](./18-03-coupled-aqueous-equilibria.md) |
+| 18.4 | [从实验数据到化学解释](./18-04-data-to-explanation-learning-paths.md) |
+| 章末 | [全书知识地图、综合诊断与后续路线](./chapter-review.md) |
 
 ## 建议先修
 
@@ -84,3 +84,8 @@ estimated_core_time: "4个核心单元"
 
 若体系涉及强氧化剂、剧毒物、挥发性重金属化合物、放射性物质或未知混合物，应把
 风险识别置于操作之前。
+
+!!! note "本章状态"
+
+    首轮自学稿，已按两轮独立评审修订；尚未完成正式科学审校与目标读者试学。
+    页内估时未按修订新增内容重新校准，仅供参考。说明见[课程说明](../../course-guide.md)。

@@ -64,14 +64,14 @@ C能构成强多重键和丰富同素异形体，而Si更倾向形成硅氧网�
 
 ## 核心单元
 
-| 单元 | 标题 | 状态 |
-|---|---|---|
-| 13.1 | [第13、14族趋势与惰性电子对](./13-01-trends-inert-pair.md) | 初稿完成 |
-| 13.2 | [硼、缺电子成键与硼化合物](./13-02-boron-electron-deficient.md) | 初稿完成 |
-| 13.3 | [铝：两性、配位与冶炼原理](./13-03-aluminum-amphoterism-electrolysis.md) | 初稿完成 |
-| 13.4 | [碳的同素异形体、氧化物与碳酸盐](./13-04-carbon-allotropes-oxides-carbonates.md) | 初稿完成 |
-| 13.5 | [硅、硅酸盐与Sn、Pb](./13-05-silicon-silicates-tin-lead.md) | 初稿完成 |
-| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) | 已复核 |
+| 单元 | 标题 |
+|---|---|
+| 13.1 | [第13、14族趋势与惰性电子对](./13-01-trends-inert-pair.md) |
+| 13.2 | [硼、缺电子成键与硼化合物](./13-02-boron-electron-deficient.md) |
+| 13.3 | [铝：两性、配位与冶炼原理](./13-03-aluminum-amphoterism-electrolysis.md) |
+| 13.4 | [碳的同素异形体、氧化物与碳酸盐](./13-04-carbon-allotropes-oxides-carbonates.md) |
+| 13.5 | [硅、硅酸盐与Sn、Pb](./13-05-silicon-silicates-tin-lead.md) |
+| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) |
 
 ## 本章不负责
 
@@ -82,3 +82,8 @@ C能构成强多重键和丰富同素异形体，而Si更倾向形成硅氧网�
 - 用“惰性电子对”替代对具体物种、介质和反应条件的分析。
 
 本章把基础模型扩展到缺电子、多中心和无限网络结构，同时保留每个模型的证据边界。
+
+!!! note "本章状态"
+
+    首轮自学稿，已按两轮独立评审修订；尚未完成正式科学审校与目标读者试学。
+    页内估时未按修订新增内容重新校准，仅供参考。说明见[课程说明](../../course-guide.md)。

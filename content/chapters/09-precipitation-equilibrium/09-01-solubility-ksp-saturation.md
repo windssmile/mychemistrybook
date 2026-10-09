@@ -236,8 +236,8 @@ a_{\ce{X^{m-}}}^{\,n}
 | AgI(s) | Ag⁺ + I⁻ | 8.3×10⁻¹⁷ |
 | CaF₂(s) | Ca²⁺ + 2F⁻ | 4.0×10⁻¹¹ |
 
-来源：[OpenStax溶度积附表](https://openstax.org/books/chemistry-2e/pages/j-solubility-products)；
-AgCl取本书与电势反算一致的两位有效数字值，Ag—氨计算统一见16.5。
+AgCl、AgI取自[Harvey《Analytical Chemistry 2.1》溶度积附表](https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_(Harvey)/16%3A_Appendix/16.10%3A_Solubility_Products)（原始数据为Martell与Smith评选值，25 ℃、零离子强度）；CaF₂取自[OpenStax溶度积附表](https://openstax.org/books/chemistry-2e/pages/j-solubility-products)。
+不同汇编的数值可差到两倍左右，同一题内应只用一套。AgCl值与10.3由电势反算的结果一致，Ag—氨计算统一见16.5。
 在纯水、无副反应模型中，AgCl的s=\(\sqrt{K_\mathrm{sp}}=1.34\times10^{-5}\ \mathrm{mol/L}\)；
 CaF₂有\(K_\mathrm{sp}=s(2s)^2=4s^3\)，故s=\(2.15\times10^{-4}\ \mathrm{mol/L}\)。
 计量不同不能直接按Ksp数值排序溶解度。

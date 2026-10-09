@@ -78,15 +78,15 @@ estimated_core_time: "6个核心单元"
 
 ## 核心单元
 
-| 单元 | 标题 | 状态 |
-|---|---|---|
-| 5.1 | [分子间作用力](./05-01-intermolecular-forces.md) | 已完成并章内复核 |
-| 5.2 | [从作用力到宏观性质](./05-02-forces-to-macroscopic-properties.md) | 已完成并章内复核 |
-| 5.3 | [晶格、晶胞与密堆积](./05-03-lattice-unit-cell-close-packing.md) | 已完成并章内复核 |
-| 5.4 | [离子晶体结构](./05-04-ionic-crystal-structures.md) | 已完成并章内复核 |
-| 5.5 | [离子晶体稳定性与晶格能](./05-05-lattice-stability-energy.md) | 已完成并章内复核 |
-| 5.6 | [固体类型、缺陷与能带入门](./05-06-solid-types-defects-bands.md) | 已完成并章内复核 |
-| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) | 已完成并章内复核 |
+| 单元 | 标题 |
+|---|---|
+| 5.1 | [分子间作用力](./05-01-intermolecular-forces.md) |
+| 5.2 | [从作用力到宏观性质](./05-02-forces-to-macroscopic-properties.md) |
+| 5.3 | [晶格、晶胞与密堆积](./05-03-lattice-unit-cell-close-packing.md) |
+| 5.4 | [离子晶体结构](./05-04-ionic-crystal-structures.md) |
+| 5.5 | [离子晶体稳定性与晶格能](./05-05-lattice-stability-energy.md) |
+| 5.6 | [固体类型、缺陷与能带入门](./05-06-solid-types-defects-bands.md) |
+| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) |
 
 ## 本章不负责
 
@@ -99,6 +99,7 @@ estimated_core_time: "6个核心单元"
 - 群论、完整固体能带计算和半导体器件物理；
 - 用理想硬球模型替代真实晶体的电子结构。
 
-本章已按5.1至5.6顺序完成，并在章末知识地图、综合练习和测验中执行整体复核；同时
-已回看第4章分子极性、可极化性、离子性—共价性连续谱与分子内/分子间作用的边界，
-并在第6章完成后复核了相变、溶解、晶格焓和缺陷形成自由能的热力学接口。
+!!! note "本章状态"
+
+    首轮自学稿，已按两轮独立评审修订；尚未完成正式科学审校与目标读者试学。
+    页内估时未按修订新增内容重新校准，仅供参考。说明见[课程说明](../../course-guide.md)。

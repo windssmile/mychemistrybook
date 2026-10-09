@@ -67,17 +67,17 @@ Lewis结构、价层电子对互斥模型、价键模型和分子轨道模型各
 
 ## 核心单元
 
-| 单元 | 标题 | 状态 |
-|---|---|---|
-| 4.1 | [化学键、键能与键的极性](./04-01-bonds-energy-polarity.md) | 初稿完成 |
-| 4.2 | [Lewis结构、形式电荷与共振](./04-02-lewis-formal-charge-resonance.md) | 初稿完成 |
-| 4.3 | [八隅体规则的适用范围](./04-03-octet-rule-scope.md) | 初稿完成 |
-| 4.4 | [VSEPR与分子几何](./04-04-vsepr-molecular-geometry.md) | 初稿完成 |
-| 4.5 | [键偶极、分子极性与结构证据](./04-05-dipoles-molecular-polarity-evidence.md) | 初稿完成 |
-| 4.6 | [价键模型、杂化与多重键](./04-06-valence-bond-hybridization-multiple-bonds.md) | 初稿完成 |
-| 4.7 | [同核双原子分子的分子轨道](./04-07-homonuclear-diatomic-molecular-orbitals.md) | 初稿完成 |
-| 4.8 | [异核成键、离域与模型选择](./04-08-heteronuclear-delocalization-model-choice.md) | 初稿完成 |
-| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) | 初稿完成 |
+| 单元 | 标题 |
+|---|---|
+| 4.1 | [化学键、键能与键的极性](./04-01-bonds-energy-polarity.md) |
+| 4.2 | [Lewis结构、形式电荷与共振](./04-02-lewis-formal-charge-resonance.md) |
+| 4.3 | [八隅体规则的适用范围](./04-03-octet-rule-scope.md) |
+| 4.4 | [VSEPR与分子几何](./04-04-vsepr-molecular-geometry.md) |
+| 4.5 | [键偶极、分子极性与结构证据](./04-05-dipoles-molecular-polarity-evidence.md) |
+| 4.6 | [价键模型、杂化与多重键](./04-06-valence-bond-hybridization-multiple-bonds.md) |
+| 4.7 | [同核双原子分子的分子轨道](./04-07-homonuclear-diatomic-molecular-orbitals.md) |
+| 4.8 | [异核成键、离域与模型选择](./04-08-heteronuclear-delocalization-model-choice.md) |
+| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) |
 
 ## 本章模型路线
 
@@ -106,7 +106,7 @@ Lewis结构、价层电子对互斥模型、价键模型和分子轨道模型各
 - 群论、不可约表示和光谱选择定则；
 - 把任何一种成键模型描述为不可修正的真实照片。
 
-4.1～4.8、章末知识地图、综合练习和测验已完成首轮章内整体复核。复核已回看第2章
-的轨道、Hund规则和磁性语言，以及第3章的电负性、氧化态、第二周期特殊性和超价
-预告。第5章完成后将再次检查分子极性与分子间作用力的边界；第11章完成后复核Lewis
-供受、CO配位和主族/配位成键模型的衔接。
+!!! note "本章状态"
+
+    首轮自学稿，已按两轮独立评审修订；尚未完成正式科学审校与目标读者试学。
+    页内估时未按修订新增内容重新校准，仅供参考。说明见[课程说明](../../course-guide.md)。

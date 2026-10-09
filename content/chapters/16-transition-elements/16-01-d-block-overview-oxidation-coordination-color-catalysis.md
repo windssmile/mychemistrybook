@@ -402,11 +402,11 @@ d–d吸收的能量取决于：
 ### 把3d经验放回周期表
 
 4d/5d轨道通常更伸展，配位分裂、自旋与高氧化态稳定性不能仅照搬3d；镧系收缩又使
-Zr/Hf等同族元素尺度相近。Ag、Cd、Hg已经是本章的4d/5d例子。
+Zr/Hf等同族元素尺度相近。本章的Ag、Cd为4d例，Hg为5d例；本书不系统展开Mo、W、铂系和Au等元素的化学。
 颜色、磁性计算的主讲分别见[11.5](../11-coordination-chemistry/11-05-crystal-field-geometry.md)、
 [11.6](../11-coordination-chemistry/11-06-spin-stability-color-magnetism.md)。
-陌生结构—性质问题统一使用[18.1总流程](../18-integration-learning-paths/18-01-unknown-species-structure-property.md)，
-反应方向和速率则用18.2的另一条流程。
+下面第9节是[18.1结构—性质总流程](../18-integration-learning-paths/18-01-unknown-species-structure-property.md)在d区的展开；
+反应方向和速率问题则用18.2的流程。
 
 ---
 

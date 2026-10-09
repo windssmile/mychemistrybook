@@ -81,15 +81,15 @@ estimated_core_time: "6个核心单元"
 
 ## 核心单元
 
-| 单元 | 标题 | 状态 |
-|---|---|---|
-| 6.1 | [系统、状态、热、功与内能](./06-01-system-state-heat-work-internal-energy.md) | 初稿完成 |
-| 6.2 | [焓、热容与量热](./06-02-enthalpy-heat-capacity-calorimetry.md) | 初稿完成 |
-| 6.3 | [Hess定律、生成焓与Born–Haber循环](./06-03-hess-formation-born-haber.md) | 初稿完成 |
-| 6.4 | [熵与变化方向](./06-04-entropy-direction.md) | 初稿完成 |
-| 6.5 | [Gibbs自由能与自发性](./06-05-gibbs-spontaneity.md) | 初稿完成 |
-| 6.6 | [温度、耦合与热力学边界](./06-06-temperature-coupling-boundaries.md) | 初稿完成 |
-| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) | 已完成并章内复核 |
+| 单元 | 标题 |
+|---|---|
+| 6.1 | [系统、状态、热、功与内能](./06-01-system-state-heat-work-internal-energy.md) |
+| 6.2 | [焓、热容与量热](./06-02-enthalpy-heat-capacity-calorimetry.md) |
+| 6.3 | [Hess定律、生成焓与Born–Haber循环](./06-03-hess-formation-born-haber.md) |
+| 6.4 | [熵与变化方向](./06-04-entropy-direction.md) |
+| 6.5 | [Gibbs自由能与自发性](./06-05-gibbs-spontaneity.md) |
+| 6.6 | [温度、耦合与热力学边界](./06-06-temperature-coupling-boundaries.md) |
+| 章末 | [知识地图、综合练习与章节测验](./chapter-review.md) |
 
 ## 本章不负责
 
@@ -105,5 +105,7 @@ estimated_core_time: "6个核心单元"
   至[7.3](../07-kinetics-equilibrium/07-03-temperature-mechanism-catalysis.md)）；
 - 电化学自由能与电势定量联系（第10章）。
 
-6.1至6.6核心单元与章末复习已完成，并执行了公式条件、符号、数值、跨节连贯性和
-第5章接口回看；第7章完成后又复核了实际反应Gibbs能、平衡位置、速率与催化边界。
+!!! note "本章状态"
+
+    首轮自学稿，已按两轮独立评审修订；尚未完成正式科学审校与目标读者试学。
+    页内估时未按修订新增内容重新校准，仅供参考。说明见[课程说明](../../course-guide.md)。
